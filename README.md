@@ -100,12 +100,11 @@ Results and evaluation reports will be saved in the `eval/` directory.
 If you use this work, please cite our upcoming paper:
 
 ```
-@article{2025VISIrisFormer,
-  title={IrisFormer (VIS Adaptation): Transformer for Visible Spectrum Iris Recognition},
-  author={YourName, et al.},
-  journal={To appear},
-  year={2025},
-  note={Preprint available soon}
+@article{venkataswamy2024smartphone,
+  title={Smartphone-based Iris Recognition through High-Quality Visible Spectrum Iris Capture},
+  author={Venkataswamy, Naveenkumar G and Liu, Yu and Singh, Surendra and Dey, Soumyabrata and Schuckers, Stephanie and Imtiaz, Masudul H},
+  journal={arXiv preprint arXiv:2412.13063},
+  year={2024}
 }
 ```
 
