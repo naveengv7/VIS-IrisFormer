@@ -116,3 +116,20 @@ A link to the final paper will be updated here once published.
 
 This implementation builds upon the original [IrisFormer](https://github.com/XianyunSun/IrisFormer) by **Xianyun Sun et al. (IEEE SPL, 2024)**.  
 We extend the framework for **Visible Spectrum Iris Recognition** and release our trained models for research reproducibility.
+
+
+## 📄 Citation
+
+If you use any part of this framework, please cite:
+
+```bibtex
+@article{venkataswamy2026open,
+  title={An Open-Source Framework for Quality-Assured Smartphone-Based Visible Light Iris Recognition},
+  author={Venkataswamy, Naveenkumar G and Liu, Yu and Dey, Soumyabrata and Schuckers, Stephanie and Imtiaz, Masudul H},
+  journal={IET Biometrics},
+  volume={2026},
+  number={1},
+  pages={7630214},
+  year={2026},
+  publisher={Wiley Online Library}
+}
